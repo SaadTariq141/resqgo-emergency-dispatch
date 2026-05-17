@@ -1,0 +1,19 @@
+{
+  "name": "resqgo-master",
+  "version": "1.0.0",
+  "description": "ResQGo Full-Stack Multi-Agent Emergency Dispatcher",
+  "main": "index.js",
+  "scripts": {
+    "backend": "cd resqgo-backend && venv\\Scripts\\activate && python app.py",
+    "frontend": "cd resqgo-frontend && npm run dev -- --open",
+    "tunnel": "./ngrok http 5000",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start-mobile": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run tunnel\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,14 @@
+# Python virtual environments & internal compiler caches
+resqgo-backend/venv/
+resqgo-backend/__pycache__/
+resqgo-backend/*.pyc
+
+# Node dependencies and local production builds
+resqgo-frontend/node_modules/
+resqgo-frontend/dist/
+node_modules/
+
+# Operating system configuration caches and logs
+.DS_Store
+Thumbs.db
+*.log
